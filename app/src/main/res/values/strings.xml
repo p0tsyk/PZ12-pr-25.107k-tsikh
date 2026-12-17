@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Кинотека</string>
+    <string name="catalog_title">Каталог фильмов</string>
+    <string name="favorites">Избранное</string>
+    <string name="search_label">Поиск фильмов</string>
+    <string name="sort_header">Сортировка</string>
+    <string name="sort_title">По названию</string>
+    <string name="sort_year">По году</string>
+    <string name="sort_rating">По рейтингу</string>
+    <string name="back">Назад</string>
+    <string name="empty_favorites">В избранном пока пусто</string>
+    <string name="add_favorite">В избранное</string>
+    <string name="remove_favorite">Убрать из избранного</string>
+</resources>
